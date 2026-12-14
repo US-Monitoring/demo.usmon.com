@@ -1,0 +1,1 @@
+import{I as e}from"./index-DW7Zg6LK.js";const s="The read is a made up sample. A real scan is not read in this demo.",t="Posting into USMON Billing is not switched on yet; the post below shows the planned connection.";function i(){return e.jsxs("div",{className:"rr-honest","data-testid":"remit-honest",children:[e.jsx("p",{children:s}),e.jsx("p",{children:t})]})}export{i as R};
